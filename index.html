@@ -10,7 +10,7 @@
 <body>
 <header class="site-header">
   <nav class="nav container">
-    <a class="logo" href="#top">Allen Mukundwa</a>
+    <a class="logo" href="#top"><span class="logo-mark">AM</span> Allen Mukundwa</a>
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -18,36 +18,39 @@
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
-      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙 Dark</button>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">Dark</button>
     </div>
   </nav>
 </header>
 
 <main id="top">
   <!-- HERO -->
-  <section class="hero container">
-    <p class="eyebrow">Warsaw, Poland · Data Science &amp; Business Analytics</p>
-    <h1>Allen Nyombayire Mukundwa</h1>
-    <p class="role">Data Scientist · AI Contributor, Digital Point-of-Entry Health Screening · Business Analytics</p>
-    <p class="value-prop">I turn real-time data into early warnings and clear decisions, building AI and analytics for a live, multi-country health screening system serving a population catchment of over 130 million.</p>
-    <div class="hero-links">
-      <a class="btn primary" href="mailto:mukundwaallen5@gmail.com">Email me</a>
-      <a class="btn" href="https://www.linkedin.com/in/allen-mukundwa" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/allen2195" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="https://rpubs.com/ANyombayire" target="_blank" rel="noopener">RPubs</a>
-    </div>
-    <div class="metrics" aria-label="Key impact numbers">
-      <div class="metric"><strong>130M+</strong><span>population catchment</span></div>
-      <div class="metric"><strong>4</strong><span>countries live: Uganda, Rwanda, Malawi, Zambia</span></div>
-      <div class="metric"><strong>2</strong><span>degrees: Computer Science &amp; Data Science</span></div>
-      <div class="metric"><strong>3</strong><span>core languages: Python, R, SQL</span></div>
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="availability"><span class="dot"></span> Open to Data Science and Business Analytics roles</p>
+      <h1>Hi, I am Allen Nyombayire Mukundwa</h1>
+      <p class="role">Data Scientist in Warsaw, working on AI for a live health screening system</p>
+      <p class="value-prop">I turn real-time data into early warnings and clear decisions. My main work is building AI and analytics for a digital point-of-entry screening system that is live in four countries and covers a population catchment of over 130 million people.</p>
+      <div class="hero-links">
+        <a class="btn primary" href="mailto:mukundwaallen5@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/allen-mukundwa" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/allen2195" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://rpubs.com/ANyombayire" target="_blank" rel="noopener">RPubs</a>
+      </div>
+      <div class="metrics" aria-label="Key numbers">
+        <div class="metric reveal"><strong data-count="130" data-suffix="M+">130M+</strong><span>population catchment covered</span></div>
+        <div class="metric reveal"><strong data-count="4" data-suffix="">4</strong><span>countries live: Uganda, Rwanda, Malawi, Zambia</span></div>
+        <div class="metric reveal"><strong data-count="2" data-suffix="">2</strong><span>degrees: Computer Science and Data Science</span></div>
+        <div class="metric reveal"><strong data-count="3" data-suffix="">3</strong><span>core languages: Python, R, SQL</span></div>
+      </div>
     </div>
   </section>
 
   <!-- INTERACTIVE Q&A -->
-  <section id="about" class="section container">
-    <h2>Get to know me: click a question</h2>
-    <p class="section-intro">Short answers, without the clutter.</p>
+  <section id="about" class="section container reveal">
+    <p class="kicker">About me</p>
+    <h2>Get to know me: tap a question</h2>
+    <p class="section-intro">Short answers, without the clutter. Pick a question and the answer changes below.</p>
     <div class="qa">
       <div class="qa-buttons" role="tablist" aria-label="Questions">
         <button class="qa-btn active" data-answer="qa-win">Biggest win?</button>
@@ -57,60 +60,69 @@
         <button class="qa-btn" data-answer="qa-why">Why data science?</button>
       </div>
       <div class="qa-panel">
-        <p id="qa-win" class="qa-answer active">Helping build the AI/ML side of a live Digital Point-of-Entry screening system, now in use in Uganda, Rwanda, Malawi and Zambia. It helps spot priority health threats, including Mpox, and sends alerts into national surveillance systems.</p>
+        <p id="qa-win" class="qa-answer active">Helping build the AI and ML side of a live Digital Point-of-Entry screening system, now in use in Uganda, Rwanda, Malawi and Zambia. It helps spot priority health threats, including Mpox, and sends alerts into national surveillance systems.</p>
         <p id="qa-do" class="qa-answer">I build and refine features, data-processing logic and model-integration code for real-time traveller screening and risk-based triage, and I turn data into KPI tracking, root-cause analysis and decision support.</p>
-        <p id="qa-tools" class="qa-answer">Python (pandas, NumPy, scikit-learn), R (tidyverse, ggplot2, R Markdown) and SQL, plus Power BI / Tableau for visualisation and Git/GitHub for reproducible, versioned work.</p>
-        <p id="qa-focus" class="qa-answer">My MSc in Data Science and Business Analytics at the University of Warsaw (2025–2027), and applying statistical modelling, forecasting and business intelligence to planning and operational problems.</p>
+        <p id="qa-tools" class="qa-answer">Python (pandas, NumPy, scikit-learn), R (tidyverse, ggplot2, R Markdown) and SQL, plus Power BI and Tableau for visualisation and Git and GitHub for reproducible, versioned work.</p>
+        <p id="qa-focus" class="qa-answer">My MSc in Data Science and Business Analytics at the University of Warsaw (2025 to 2027), and applying statistical modelling, forecasting and business intelligence to planning and operational problems.</p>
         <p id="qa-why" class="qa-answer">Because good data changes response times from days to minutes. My work sits where computer science, statistics and real-world operations meet, so findings have to be clear enough for frontline, policy and executive audiences alike.</p>
       </div>
+    </div>
+    <div class="work-style">
+      <div class="style-card"><h3>Fast, real-time focus</h3><p>Screening and alerts that work in the moment, not days later in a report.</p></div>
+      <div class="style-card"><h3>Clear for every audience</h3><p>Findings written so frontline teams, policy makers and executives can all act on them.</p></div>
+      <div class="style-card"><h3>Reproducible work</h3><p>Versioned code and published analyses that anyone can re-run and check.</p></div>
     </div>
   </section>
 
   <!-- EXPERIENCE -->
-  <section id="experience" class="section container">
-    <h2>Work Experience &amp; Impact</h2>
-    <p class="section-intro">Click a role to expand the details.</p>
+  <section id="experience" class="section band">
+    <div class="container reveal">
+      <p class="kicker">Experience</p>
+      <h2>Where I have worked</h2>
+      <p class="section-intro">Tap a role to see what I did there.</p>
 
-    <article class="job-card">
-      <button class="job-header" aria-expanded="true">
-        <span><strong>Artificial Intelligence &amp; Machine Learning Contributor</strong><br>
-        <small>Digital Point-of-Entry (PoE) Screening System · 2024 – Present</small></span>
-        <span class="chev">▾</span>
-      </button>
-      <div class="job-body open">
-        <p>I help with the AI side of a digital system used to screen travellers at points of entry. It replaced a paper-based process with real-time screening and alerts.</p>
-        <ul>
-          <li>Work on detection of priority health threats, including Mpox, and on risk-based triage of travellers.</li>
-          <li>Build features and data-processing code, and help connect models into the live system.</li>
-          <li>Alerts go into national disease-surveillance systems.</li>
-        </ul>
-        <div class="tag-row"><span>Python</span><span>R</span><span>Machine Learning</span><span>Digital Health</span></div>
-      </div>
-    </article>
+      <article class="job-card">
+        <button class="job-header" aria-expanded="true">
+          <span><strong>Artificial Intelligence and Machine Learning Contributor</strong><br>
+          <small>Digital Point-of-Entry (PoE) Screening System, 2024 to Present</small></span>
+          <span class="chev">▾</span>
+        </button>
+        <div class="job-body open">
+          <p>I help with the AI side of a digital system used to screen travellers at points of entry. It replaced a paper-based process with real-time screening and alerts.</p>
+          <ul>
+            <li>Work on detection of priority health threats, including Mpox, and on risk-based triage of travellers.</li>
+            <li>Build features and data-processing code, and help connect models into the live system.</li>
+            <li>Alerts go into national disease-surveillance systems.</li>
+          </ul>
+          <div class="tag-row"><span>Python</span><span>R</span><span>Machine Learning</span><span>Digital Health</span></div>
+        </div>
+      </article>
 
-    <article class="job-card">
-      <button class="job-header" aria-expanded="false">
-        <span><strong>Customer Service Advisor, Global Client Services</strong><br>
-        <small>Capita Polska · Sep 2022 – Present · Poland</small></span>
-        <span class="chev">▸</span>
-      </button>
-      <div class="job-body">
-        <p>Enterprise-grade client-service operations for Capita plc, a London Stock Exchange-listed business-process services company, in a GDPR and ISO-aligned regulated environment.</p>
-        <ul>
-          <li>Manage complex, high-volume interactions with first-contact resolution within measured SLA windows.</li>
-          <li>Apply structured root-cause analysis to recurring failure modes and translate customer-voice signals into process-improvement insight.</li>
-          <li>Work across Operations, Quality Assurance, Workforce Management, Compliance and Client-Relationship functions on First-Contact Resolution, CSAT and NPS performance.</li>
-          <li>Sustain consistently high performance on quality scorecards under deadline-driven caseloads.</li>
-        </ul>
-        <div class="tag-row"><span>Root-Cause Analysis</span><span>KPI Tracking</span><span>GDPR</span><span>Stakeholder Communication</span></div>
-      </div>
-    </article>
+      <article class="job-card">
+        <button class="job-header" aria-expanded="false">
+          <span><strong>Customer Service Advisor, Global Client Services</strong><br>
+          <small>Capita Polska, Sep 2022 to Present, Poland</small></span>
+          <span class="chev">▸</span>
+        </button>
+        <div class="job-body">
+          <p>Client-service operations for Capita plc in a GDPR and ISO-aligned regulated environment.</p>
+          <ul>
+            <li>Manage complex, high-volume interactions with first-contact resolution within measured SLA windows.</li>
+            <li>Use structured root-cause analysis on recurring issues and turn customer feedback into process-improvement ideas.</li>
+            <li>Work with Operations, Quality Assurance, Workforce Management, Compliance and Client teams on First-Contact Resolution, CSAT and NPS.</li>
+            <li>Keep consistently high scores on quality scorecards under deadline-driven caseloads.</li>
+          </ul>
+          <div class="tag-row"><span>Root-Cause Analysis</span><span>KPI Tracking</span><span>GDPR</span><span>Stakeholder Communication</span></div>
+        </div>
+      </article>
+    </div>
   </section>
 
   <!-- PROJECTS -->
-  <section id="projects" class="section container">
-    <h2>Project Showcase</h2>
-    <p class="section-intro">Filter by category.</p>
+  <section id="projects" class="section container reveal">
+    <p class="kicker">Projects</p>
+    <h2>Things I have built</h2>
+    <p class="section-intro">Filter by category to see the kind of work you are interested in.</p>
     <div class="filters">
       <button class="filter-btn active" data-filter="all">All</button>
       <button class="filter-btn" data-filter="health">Health AI</button>
@@ -118,85 +130,99 @@
       <button class="filter-btn" data-filter="analytics">Analytics</button>
     </div>
     <div class="cards">
-      <article class="card" data-category="health">
+      <article class="card cat-health" data-category="health">
+        <p class="card-label">Health AI</p>
         <h3>Digital Point-of-Entry Screening System</h3>
-        <p class="card-meta">2024 – Present</p>
-        <p>AI/ML work on a screening system in use in Uganda, Rwanda, Malawi and Zambia.</p>
+        <p class="card-meta">2024 to Present</p>
+        <p>AI and ML work on a screening system in use in Uganda, Rwanda, Malawi and Zambia.</p>
         <p><strong>Outcome:</strong> Real-time detection and alerts for cross-border health threats, sent into national surveillance systems.</p>
         <div class="tag-row"><span>Python</span><span>ML</span><span>Real-time data</span></div>
       </article>
-      <article class="card" data-category="research">
+      <article class="card cat-research" data-category="research">
+        <p class="card-label">Research</p>
         <h3>Reproducible Research on RPubs</h3>
-        <p class="card-meta">Independent · Ongoing</p>
-        <p>Published reproducible analytical studies on RPubs (RStudio) spanning exploratory analysis, statistical inference, regression and classification modelling, and data-visualisation storytelling.</p>
-        <p><strong>Outcome:</strong> Transparent, auditable, re-executable analyses following tidyverse and FAIR-aligned principles.</p>
+        <p class="card-meta">Independent, Ongoing</p>
+        <p>Published reproducible analytical studies on RPubs covering exploratory analysis, statistical inference, regression and classification modelling, and data visualisation.</p>
+        <p><strong>Outcome:</strong> Transparent analyses that anyone can re-run and check, following tidyverse and FAIR-aligned principles.</p>
         <div class="tag-row"><span>R</span><span>R Markdown</span><span>tidyverse</span></div>
-        <p><a href="https://rpubs.com/ANyombayire" target="_blank" rel="noopener">View on RPubs →</a></p>
+        <p><a class="card-link" href="https://rpubs.com/ANyombayire" target="_blank" rel="noopener">View on RPubs</a></p>
       </article>
-      <article class="card" data-category="analytics">
+      <article class="card cat-analytics" data-category="analytics">
+        <p class="card-label">Analytics</p>
         <h3>Operational Analytics at Capita</h3>
-        <p class="card-meta">Capita Polska · 2022 – Present</p>
-        <p>Data-informed service operations: KPI tracking, quality scorecards, and root-cause analysis of recurring failure modes, escalated through operational-excellence and QA channels.</p>
-        <p><strong>Outcome:</strong> Actionable process-improvement insight from customer-voice signals, focused on FCR, CSAT and NPS.</p>
+        <p class="card-meta">Capita Polska, 2022 to Present</p>
+        <p>KPI tracking, quality scorecards, and root-cause analysis of recurring issues in day-to-day service operations.</p>
+        <p><strong>Outcome:</strong> Practical process-improvement ideas from customer feedback, focused on FCR, CSAT and NPS.</p>
         <div class="tag-row"><span>KPI Dashboards</span><span>Root-Cause Analysis</span><span>SLA</span></div>
       </article>
     </div>
   </section>
 
   <!-- SKILLS -->
-  <section id="skills" class="section container">
-    <h2>Skills &amp; Tools</h2>
-    <div class="skills-grid">
-      <div class="skill-group">
-        <h3>Data &amp; Code</h3>
-        <ul><li>Python: pandas, NumPy, scikit-learn, matplotlib, Plotly, Jupyter</li><li>R: tidyverse, ggplot2, caret, tidymodels, R Markdown</li><li>SQL: PostgreSQL, MySQL · MongoDB (NoSQL)</li><li>Java, C#, JavaScript (working)</li></ul>
+  <section id="skills" class="section band">
+    <div class="container reveal">
+      <p class="kicker">Skills</p>
+      <h2>What I work with</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Data and code</h3>
+          <p>SQL, Python, R, Git and GitHub</p>
+          <ul><li>Python: pandas, NumPy, scikit-learn, matplotlib, Plotly, Jupyter</li><li>R: tidyverse, ggplot2, caret, tidymodels, R Markdown</li><li>SQL: PostgreSQL, MySQL, and MongoDB (NoSQL)</li><li>Java, C# and JavaScript (working knowledge)</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>ML and AI</h3>
+          <p>Building and checking models that people rely on</p>
+          <ul><li>Supervised and unsupervised learning</li><li>Regression, classification and clustering</li><li>Ensemble methods: Random Forest, XGBoost, LightGBM</li><li>Feature engineering, model evaluation and validation</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Dashboards and reporting</h3>
+          <p>Power BI, Tableau and clear written reporting</p>
+          <ul><li>Power BI and Tableau (working knowledge)</li><li>ggplot2, matplotlib and Plotly</li><li>R Markdown dashboards and executive reporting</li><li>ETL and ELT, data modelling, data quality checks</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Domain skills</h3>
+          <p>Health systems, data protection and teamwork</p>
+          <ul><li>Digital health and disease-surveillance systems</li><li>IHR (2005), DHIS2 concepts, HL7 FHIR basics</li><li>GDPR, ISO/IEC 27001 awareness, FAIR data principles</li><li>Docker basics, Agile and Scrum</li></ul>
+        </div>
       </div>
-      <div class="skill-group">
-        <h3>ML &amp; AI</h3>
-        <ul><li>Supervised &amp; unsupervised learning</li><li>Regression, classification, clustering</li><li>Ensemble methods: Random Forest, XGBoost, LightGBM</li><li>Feature engineering, model evaluation &amp; validation</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Dashboards &amp; BI</h3>
-        <ul><li>Power BI, Tableau (working)</li><li>ggplot2, matplotlib, Plotly</li><li>R Markdown dashboards &amp; executive reporting</li><li>ETL / ELT, data modelling, data quality &amp; validation</li></ul>
-      </div>
-      <div class="skill-group">
-        <h3>Domain Skills</h3>
-        <ul><li>Digital health &amp; disease-surveillance systems</li><li>IHR (2005), DHIS2 concepts, HL7 FHIR fundamentals</li><li>GDPR, ISO/IEC 27001 awareness, FAIR data principles</li><li>Git / GitHub, Docker fundamentals, Agile / Scrum</li></ul>
-      </div>
+      <p class="languages"><strong>Languages:</strong> English, full professional proficiency (C1/C2). Kinyarwanda, native.</p>
     </div>
-    <p class="languages"><strong>Languages:</strong> English: full professional proficiency (C1/C2) · Kinyarwanda: native</p>
   </section>
 
   <!-- EDUCATION -->
-  <section id="education" class="section container">
+  <section id="education" class="section container reveal">
+    <p class="kicker">Education</p>
     <h2>Education</h2>
     <div class="edu-grid">
       <div class="edu-card">
         <h3>Master of Data Science and Business Analytics</h3>
-        <p>University of Warsaw · Warsaw, Poland<br>2025 – 2027 (Expected)</p>
+        <p>University of Warsaw, Warsaw, Poland<br>2025 to 2027 (Expected)</p>
       </div>
       <div class="edu-card">
         <h3>Bachelor of Science in Computer Science</h3>
-        <p>WSB Merito University Poznań · Poznań, Poland<br>2021 – 2024</p>
+        <p>WSB Merito University Poznan, Poznan, Poland<br>2021 to 2024</p>
       </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section container contact">
-    <h2>Contact</h2>
-    <p>Based in Warsaw, Poland. Open to data science, business analytics and planning roles.</p>
-    <p>
-      <a href="mailto:mukundwaallen5@gmail.com">mukundwaallen5@gmail.com</a><br>
-      <a href="https://www.linkedin.com/in/allen-mukundwa" target="_blank" rel="noopener">LinkedIn</a> ·
-      <a href="https://github.com/allen2195" target="_blank" rel="noopener">GitHub: allen2195</a> ·
-      <a href="https://rpubs.com/ANyombayire" target="_blank" rel="noopener">RPubs</a>
-    </p>
+  <section id="contact" class="section container reveal">
+    <div class="contact-card">
+      <p class="kicker">Contact</p>
+      <h2>Let us talk</h2>
+      <p>I am based in Warsaw, Poland, and I am looking for Data Science, Business Analytics and planning roles where I can stay close to the decisions behind the data and keep learning.</p>
+      <div class="hero-links">
+        <a class="btn primary" href="mailto:mukundwaallen5@gmail.com">mukundwaallen5@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/allen-mukundwa" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/allen2195" target="_blank" rel="noopener">GitHub: allen2195</a>
+        <a class="btn" href="https://rpubs.com/ANyombayire" target="_blank" rel="noopener">RPubs</a>
+      </div>
+    </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="container"><p>© <span id="year"></span> Allen Nyombayire Mukundwa · Built with plain HTML, CSS &amp; JavaScript for GitHub Pages.</p></div>
+  <div class="container"><p>(c) <span id="year"></span> Allen Nyombayire Mukundwa. Built with plain HTML, CSS and JavaScript for GitHub Pages.</p></div>
 </footer>
 <script src="script.js"></script>
 </body>
