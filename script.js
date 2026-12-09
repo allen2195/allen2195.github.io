@@ -1,4 +1,4 @@
-// Allen Mukundwa — portfolio interactions
+// Allen Mukundwa - portfolio interactions
 // 1) Light / dark theme toggle (remembered in localStorage)
 (function () {
   var root = document.documentElement;
@@ -18,7 +18,7 @@
   });
 })();
 
-// 2) Interactive Q&A — click a prompt to reveal its answer
+// 2) Interactive Q&A: click a prompt to reveal its answer
 (function () {
   var buttons = document.querySelectorAll('.qa-btn');
   var answers = document.querySelectorAll('.qa-answer');
