@@ -128,3 +128,22 @@
 
 // 8) Footer year
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Project 4: Bike Share Demand card
+(function () {
+  var grid = document.querySelector('#projects .cards');
+  if (!grid || document.getElementById('bike-share-demand-card')) return;
+  var card = document.createElement('article');
+  card.className = 'card cat-analytics';
+  card.dataset.category = 'analytics';
+  card.id = 'bike-share-demand-card';
+  card.innerHTML =
+    '<p class="card-label">Project 4 - Analytics</p>' +
+    '<h3>Bike Share Demand: When Should an Operator Add Bikes?</h3>' +
+    '<p class="card-meta">UCI Capital Bikeshare, Washington, DC, 2011 to 2012 - 731 days, 17,379 hours</p>' +
+    '<p>Clear days averaged 4,877 rentals. Light rain or snow averaged 1,803, about 63% below clear. Working days peaked at 08:00 and 17:00, and four hours held 38.7% of rentals. Non-working days peaked late morning, with 41.1% from 11:00 to 15:00.</p>' +
+    '<p><strong>Recommendation:</strong> Use two rebalancing plans, check the forecast before staffing vans, and plan near one third of clear day demand on rain days. Old DC data, not Warsaw today, so test locally before spending money.</p>' +
+    '<div class="tag-row"><span>Python</span><span>Data Analysis</span><span>Operations</span></div>' +
+    '<p><a href="https://github.com/allen2195/bike-share-demand" target="_blank" rel="noopener">View on GitHub</a></p>';
+  grid.insertBefore(card, grid.firstChild);
+})();
