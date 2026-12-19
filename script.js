@@ -147,3 +147,55 @@ document.getElementById('year').textContent = new Date().getFullYear();
     '<p><a href="https://github.com/allen2195/bike-share-demand" target="_blank" rel="noopener">View on GitHub</a></p>';
   grid.insertBefore(card, grid.firstChild);
 })();
+
+// 10) Project 5 (fun): Warsaw Christmas snow card, added 19 Dec 2026.
+(function () {
+  var grid = document.querySelector('#projects .grid');
+  if (!grid || grid.querySelector('[data-project="warsaw-christmas-snow"]')) return;
+  var card = document.createElement('article');
+  card.className = 'card cat-analytics';
+  card.setAttribute('data-category', 'fun');
+  card.setAttribute('data-project', 'warsaw-christmas-snow');
+  card.setAttribute('data-src', 'Open-Meteo ERA5');
+  card.innerHTML =
+    '<p class="card-label">Project 5 - Fun</p>' +
+    '<h3>How Often Is Christmas White in Warsaw?</h3>' +
+    '<p class="card-meta">Open-Meteo ERA5, 24 to 26 December 1980 to 2025</p>' +
+    '<p>Fun project. A coin flip, roughly: snow fell on at least one of ' +
+    '24 to 26 December in 22 of 46 Christmases (48%). The mean ' +
+    'temperature was -0.04 \u00B0C and 64% of nights were below ' +
+    'freezing. The warmest Christmas was 2015 at 7.0 \u00B0C and the ' +
+    'coldest was 2002 at -13.7 \u00B0C.</p>' +
+    '<p><strong>Finding:</strong> a white Christmas in Warsaw is close ' +
+    'to a coin flip, because the average Christmas sits almost exactly ' +
+    'at freezing point.</p>' +
+    '<div class="tag-row"><span>Python</span><span>Open-Meteo ERA5</span>' +
+    '<span>Fun</span></div>' +
+    '<p><a href="https://github.com/allen2195/warsaw-christmas-snow" ' +
+    'target="_blank" rel="noopener">View on GitHub</a></p>';
+  grid.insertBefore(card, grid.firstChild);
+
+  var firstBtn = document.querySelector('.filter-btn');
+  if (firstBtn && firstBtn.parentNode &&
+      !document.querySelector('.filter-btn[data-filter="fun"]')) {
+    var funBtn = document.createElement('button');
+    funBtn.className = 'filter-btn';
+    funBtn.setAttribute('data-filter', 'fun');
+    funBtn.textContent = 'Fun';
+    firstBtn.parentNode.appendChild(funBtn);
+  }
+
+  document.querySelectorAll('.filter-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      document.querySelectorAll('.filter-btn').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      document.querySelectorAll('.card').forEach(function (c) {
+        var show = filter === 'all' ||
+          c.getAttribute('data-category') === filter;
+        c.classList.toggle('hide', !show);
+      });
+    });
+  });
+})();
