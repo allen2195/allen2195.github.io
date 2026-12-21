@@ -199,3 +199,29 @@ document.getElementById('year').textContent = new Date().getFullYear();
     });
   });
 })();
+
+
+// 11) Project 6: Poland AI gap card, added 21 Dec 2026.
+(function () {
+  var grid = document.querySelector('#projects .grid');
+  if (!grid || grid.querySelector('[data-project="poland-ai-gap"]')) return;
+  var card = document.createElement('article');
+  card.className = 'card cat-analytics';
+  card.setAttribute('data-category', 'analytics');
+  card.setAttribute('data-project', 'poland-ai-gap');
+  card.setAttribute('data-src', 'Eurostat');
+  card.innerHTML =
+    '<p class="card-label">Project 6 - Analytics</p>' +
+    "<h3>Poland's AI Gap Is Mostly a Small Firm Gap</h3>" +
+    '<p class="card-meta">Eurostat 2026, AI use by firm size, Poland vs EU27</p>' +
+    '<p>If small firms in Poland (10 to 49 employees) used AI at the ' +
+    'EU rate for small firms, Poland would rise from 17.5% to about ' +
+    '30.2%, near the EU27 average of 32.5%.</p>' +
+    '<p><strong>Finding:</strong> large firms in Poland are close to ' +
+    'the EU average (55.2% vs 56.0%), so the gap is mostly a small ' +
+    'firm gap: 15.2% vs 30.2% for small firms.</p>' +
+    '<div class="tag-row"><span>Python</span><span>Eurostat</span></div>' +
+    '<p><a href="https://github.com/allen2195/poland-ai-gap" ' +
+    'target="_blank" rel="noopener">View on GitHub</a></p>';
+  grid.insertBefore(card, grid.firstChild);
+})();
