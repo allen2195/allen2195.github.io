@@ -217,9 +217,9 @@ document.getElementById('year').textContent = new Date().getFullYear();
     '<p>If small firms in Poland (10 to 49 employees) used AI at the ' +
     'EU rate for small firms, Poland would rise from 17.5% to about ' +
     '30.2%, near the EU27 average of 32.5%.</p>' +
-    '<p><strong>Finding:</strong> large firms in Poland are close to ' +
-    'the EU average (55.2% vs 56.0%), so the gap is mostly a small ' +
-    'firm gap: 15.2% vs 30.2% for small firms.</p>' +
+    '<p><strong>Finding:</strong> large firms in Poland are closer to ' +
+    'the EU average (62.6% vs 70.8%), so the gap is mostly a small ' +
+    'firm gap: 13.3% vs 28.8% for small firms.</p>' +
     '<div class="tag-row"><span>Python</span><span>Eurostat</span></div>' +
     '<p><a href="https://github.com/allen2195/poland-ai-gap" ' +
     'target="_blank" rel="noopener">View on GitHub</a></p>';
