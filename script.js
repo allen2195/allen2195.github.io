@@ -150,7 +150,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // 10) Project 5 (fun): Warsaw Christmas snow card, added 19 Dec 2026.
 (function () {
-  var grid = document.querySelector('#projects .grid');
+  var grid = document.querySelector('#projects .cards');
   if (!grid || grid.querySelector('[data-project="warsaw-christmas-snow"]')) return;
   var card = document.createElement('article');
   card.className = 'card cat-analytics';
