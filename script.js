@@ -203,7 +203,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // 11) Project 6: Poland AI gap card, added 21 Dec 2026.
 (function () {
-  var grid = document.querySelector('#projects .grid');
+  var grid = document.querySelector('#projects .cards');
   if (!grid || grid.querySelector('[data-project="poland-ai-gap"]')) return;
   var card = document.createElement('article');
   card.className = 'card cat-analytics';
