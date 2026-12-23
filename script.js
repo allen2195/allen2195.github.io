@@ -225,3 +225,29 @@ document.getElementById('year').textContent = new Date().getFullYear();
     'target="_blank" rel="noopener">View on GitHub</a></p>';
   grid.insertBefore(card, grid.firstChild);
 })();
+
+
+// 12) Project 7: Poland online shopping problems card, added 23 Dec 2026.
+(function () {
+  var grid = document.querySelector('#projects .cards');
+  if (!grid || grid.querySelector('[data-project="poland-online-shopping-problems"]')) return;
+  var card = document.createElement('article');
+  card.className = 'card cat-analytics';
+  card.setAttribute('data-category', 'analytics');
+  card.setAttribute('data-project', 'poland-online-shopping-problems');
+  card.setAttribute('data-src', 'Eurostat');
+  card.innerHTML =
+    '<p class="card-label">Project 7 - Analytics</p>' +
+    "<h3>Poland's Online Shopping Works Better Than the EU Average</h3>" +
+    '<p class="card-meta">Eurostat 2025, online shopping problems, Poland vs EU27</p>' +
+    '<p>In 2025, 20.6% of online shoppers in Poland reported a problem, ' +
+    'compared with 35.4% in the EU27.</p>' +
+    '<p><strong>Finding:</strong> late delivery is still the problem. It was ' +
+    'reported by 11.0% of online shoppers in Poland, equal to 53.2% of ' +
+    'those who reported any problem. The figures count people, not orders, ' +
+    'so they do not show how many orders went wrong.</p>' +
+    '<div class="tag-row"><span>Python</span><span>Eurostat</span></div>' +
+    '<p><a href="https://github.com/allen2195/poland-online-shopping-problems" ' +
+    'target="_blank" rel="noopener">View on GitHub</a></p>';
+  grid.insertBefore(card, grid.firstChild);
+})();
