@@ -253,7 +253,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 })();
 // 13) Project 8: Rwanda wallet card, added 27 Dec 2026.
 (function () {
-  var grid = document.querySelector('#projects .grid');
+  var grid = document.querySelector('#projects .cards');
   if (!grid || grid.querySelector('[data-project="rwanda-wallet-is-the-bank"]')) return;
   var card = document.createElement('article');
   card.className = 'card cat-analytics';
