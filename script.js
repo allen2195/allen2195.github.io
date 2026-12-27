@@ -251,3 +251,23 @@ document.getElementById('year').textContent = new Date().getFullYear();
     'target="_blank" rel="noopener">View on GitHub</a></p>';
   grid.insertBefore(card, grid.firstChild);
 })();
+// 13) Project 8: Rwanda wallet card, added 27 Dec 2026.
+(function () {
+  var grid = document.querySelector('#projects .grid');
+  if (!grid || grid.querySelector('[data-project="rwanda-wallet-is-the-bank"]')) return;
+  var card = document.createElement('article');
+  card.className = 'card cat-analytics';
+  card.setAttribute('data-category', 'analytics');
+  card.setAttribute('data-project', 'rwanda-wallet-is-the-bank');
+  card.setAttribute('data-src', 'FinScope');
+  card.innerHTML =
+    '<p class="card-label">Project 8 - Analytics</p>' +
+    '<h3>In Rwanda, the Wallet Is the Bank</h3>' +
+    '<p class="card-meta">FinScope 2024, mobile money and banking in Rwanda</p>' +
+    '<p>Mobile wallets rose from 60% to 77% of adults, while only 22% were banked in 2024.</p>' +
+    '<p><strong>Finding:</strong> daily wallet use rose from 4% to 19%, so the wallet now works as the main account for many people.</p>' +
+    '<div class="tag-row"><span>Python</span><span>FinScope</span></div>' +
+    '<p><a href="https://github.com/allen2195/rwanda-wallet-is-the-bank" ' +
+    'target="_blank" rel="noopener">View on GitHub</a></p>';
+  grid.insertBefore(card, grid.firstChild);
+})();
