@@ -98,3 +98,8 @@ html[data-theme="dark"] .qa-btn.active,html[data-theme="dark"] .filter-btn.activ
 .reveal.visible{opacity:1;transform:none}
 @media (max-width:640px){.hero{padding:38px 0 32px}.hero h1{font-size:2rem}.section{padding:36px 18px}.contact-card{padding:20px}}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.btn,.card{transition:none}html{scroll-behavior:auto}}
+/* Only hide reveal sections when JavaScript is available, so content is never blank without it. */
+.reveal{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(14px)}
+.js .reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
