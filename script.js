@@ -271,3 +271,39 @@ document.getElementById('year').textContent = new Date().getFullYear();
     'target="_blank" rel="noopener">View on GitHub</a></p>';
   grid.insertBefore(card, grid.firstChild);
 })();
+
+// 14) Project 9: Poland eating out prices card, added 29 Dec 2026.
+(function () {
+  var grid = document.querySelector('#projects .cards');
+  if (!grid || grid.querySelector('[data-project="poland-eating-out-prices"]')) return;
+  var card = document.createElement('article');
+  card.className = 'card cat-analytics';
+  card.setAttribute('data-category', 'analytics');
+  card.setAttribute('data-project', 'poland-eating-out-prices');
+  card.setAttribute('data-src', 'Eurostat');
+  card.innerHTML =
+    '<p class="card-label">Project 9 - Analytics</p>' +
+    '<h3>Eating out in Poland got 71% pricier. Groceries did not keep up</h3>' +
+    '<p class="card-meta">Eurostat HICP, Jan 2020 to Dec 2025, Poland vs EU27</p>' +
+    '<p>Eating out in Poland rose 71% (70.8%) against 47% (47.0%) for groceries.</p>' +
+    '<p><strong>Finding:</strong> in the EU27 the pattern flipped, with food up 36.4% and catering up 32.6%. Catering means restaurants, cafes and canteens, not delivery fees.</p>' +
+    '<div class="tag-row"><span>Python</span><span>Eurostat</span><span>HICP</span></div>' +
+    '<p><a href="https://github.com/allen2195/poland-eating-out-prices" ' +
+    'target="_blank" rel="noopener">View on GitHub</a></p>';
+  grid.insertBefore(card, grid.firstChild);
+})();
+// 15) Rebind project filters after inserted cards so all cards filter.
+(function () {
+  var buttons = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#projects .card');
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      cards.forEach(function (card) {
+        var category = card.getAttribute('data-category');
+        if (filter === 'all' || category === filter) card.classList.remove('hide');
+        else card.classList.add('hide');
+      });
+    });
+  });
+})();
